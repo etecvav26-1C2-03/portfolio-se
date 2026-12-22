@@ -1,22 +1,21 @@
-# 📌portfolio-se  (Sistemas Embarcados e IoT)
+# Sistemas Embarcados e IoT (Embedded Systems and IoT)
 
-- Turma: 1C2
-- Disciplina: SE - SISTEMAS EMBARCADOS e IoT
-- Grupo: Cauan, Eduardo, Felipe, Gabriel, Guilherme e Richard
+[English](README.md)
 
-### 🎯 Objetivo
-- Este portfólio foi desenvolvido com o objetivo de registrar e apresentar os conhecimentos adquiridos na disciplina de SE (Sistemas Embarcados e IoT) conforme os professores Ronildo e Roberto pediu. Ao longo das atividades, estudamos diversos códigos e aprendemos a resolver problemas com eles.
+Portfólio de estudo de Sistemas Embarcados e IoT, 1º ano (2026). Turma 1C2 do técnico em Desenvolvimento de Sistemas da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Professores: Ronildo e Roberto.
 
-- O repositório reúne exercícios, projetos e atividades realizadas durante a disciplina, demonstrando a evolução do aprendizado e a aplicação prática dos conteúdos estudados. Além disso, este trabalho foi desenvolvido em equipe por quatro integrantes, promovendo a colaboração, a divisão de tarefas e o compartilhamento de conhecimentos entre os membros do grupo.
+O repositório reúne as atividades da matéria, separadas por bimestre. A turma trabalhou em duplas: Eduardo e Guilherme, e Felipe e Gabriel. A maior parte das atividades foi feita no Tinkercad com Arduino e entregue em PDF ou Word.
 
-- Dessa forma, este portfólio serve como uma demonstração das habilidades desenvolvidas ao longo do curso e como um registro da trajetória de aprendizagem na área de programação.
+## Conteúdo
 
+| Bimestre | O que tem |
+|---|---|
+| [1º bimestre](term-1) | Semáforo, potenciômetro e conceitos de IoT |
+| [2º bimestre](term-2) | Dado eletrônico e semáforo com `millis()` |
+| [3º bimestre](term-3) | Sensor ultrassônico, escavadeira, servo motor e atividades escritas |
+| [4º bimestre](term-4) | Ainda não preenchido |
 
-### ➡️ Linguagem atual
-<img width="53" height="20" alt="cpp-badge" src="https://github.com/user-attachments/assets/eb6adf31-0850-446c-baf4-ebd0fbc5903e" />
+## Créditos
 
-### 👥 Trios
-
-- {Eduardo, Guilherme e Richard}
-- {Cauan, Felipe e Gabriel}
-
+- Felipe Barbosa Santos, Eduardo Bargueiras e Gabriel Fernandes Barbarini.
+- Guilherme Lakonski, que fez parte do grupo em 2026.

@@ -1,13 +1,11 @@
+# 2º bimestre
 
+[English](README.md)
 
-## 📋 Cronograma - 2 Bimestre
-
-
-| Menção | Atividade | Data Entrega |Link | Obs|
-|--------|-----|-----|-|-|
-| M1 | 1C2_SistEmbarcados_Atividade03.pdf | 19/05/2026|[Abrir](https://www.tinkercad.com/things/gBLFdUmbZAc-dado?sharecode=id2KvuPUhNejQWpgtwK3KQ4m8_KYUA7c30HICVUjPtc)|Eduardo e Guilherme |
-| M3 | 1C2_SistEmbarcados_Atividade04_Semaforo.pdf | 26/05/2026 | [Abrir](https://www.tinkercad.com/things/dN0jjMCyQrb-semaforo-1c2-2bimestre?sharecode=saQzACZWyI9ig4Qips7MWardr-Biyhfu2W5KpO-5Tzc) |Eduardo e Guilherme |
-| M4 | 1C2_SistEmbarcados_Atividade04_SemaforoMillis().pdf | 26/05/2026 | [Abrir](https://www.tinkercad.com/things/dVznaQ46LEU-millis-semaforo-1c2-2bimestre?sharecode=UpDCyIODJ9OAqwk4h8rsTz81uoCNNFXUk9qCgVkegxg) |Eduardo e Guilherme |
-| M5 | 1C2_SistEmbarcados_Atividade03.pdf | 19/05/2026|[Abrir](https://github.com/etecvav26-1C2-03/portfolio-se/blob/main/02-BIMESTRE/felipe-gabriel/Trabalho_Dado_Eletronico-SE.pdf)|Felipe e Gabriel |
-| M4 | 1C2_SistEmbarcados_Atividade04.pdf | 26/05/2026 | Abrir |Felipe e Gabriel |
-
+| Atividade | Data de entrega | Quem | Arquivos |
+|---|---|---|---|
+| Atividade 03: dado eletrônico | 19/05/2026 | Eduardo e Guilherme | [PDF](01-activity-03-electronic-dice/eduardo-guilherme/DADO-ELETRONICO---2BIM.pdf), [Tinkercad](https://www.tinkercad.com/things/gBLFdUmbZAc-dado?sharecode=id2KvuPUhNejQWpgtwK3KQ4m8_KYUA7c30HICVUjPtc) |
+| Atividade 03: dado eletrônico | 19/05/2026 | Felipe e Gabriel | [PDF](01-activity-03-electronic-dice/felipe-gabriel/Trabalho_Dado_Eletronico-SE.pdf) |
+| Atividade 04: semáforo | 26/05/2026 | Eduardo e Guilherme | [PDF](02-activity-04-traffic-light/eduardo-guilherme/SEMAFORO_2026.pdf), [Tinkercad](https://www.tinkercad.com/things/dN0jjMCyQrb-semaforo-1c2-2bimestre?sharecode=saQzACZWyI9ig4Qips7MWardr-Biyhfu2W5KpO-5Tzc) |
+| Atividade 04: semáforo com millis() | 26/05/2026 | Eduardo e Guilherme | [PDF](02-activity-04-traffic-light/eduardo-guilherme/SEMAFORO_MILLIS.pdf), [Tinkercad](https://www.tinkercad.com/things/dVznaQ46LEU-millis-semaforo-1c2-2bimestre?sharecode=UpDCyIODJ9OAqwk4h8rsTz81uoCNNFXUk9qCgVkegxg) |
+| Atividade 04: semáforo | 26/05/2026 | Felipe e Gabriel | [code](02-activity-04-traffic-light/felipe-gabriel/codigo-2-t) |
